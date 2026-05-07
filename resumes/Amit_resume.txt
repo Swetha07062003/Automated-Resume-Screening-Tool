@@ -1,0 +1,16 @@
+Name: Amit
+
+Summary:
+Enthusiastic software engineer with 5 years of experience.
+
+Skills:
+Python, Pandas, Data Analysis
+
+Projects:
+- Worked on data analysis and visualization
+
+Experience:
+Worked on real-world applications using Python, Pandas, Data Analysis
+
+Education:
+B.Tech in Computer Science

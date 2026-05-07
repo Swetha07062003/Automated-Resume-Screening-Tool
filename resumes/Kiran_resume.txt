@@ -1,0 +1,16 @@
+Name: Kiran
+
+Summary:
+Enthusiastic software engineer with 1 years of experience.
+
+Skills:
+HTML, CSS, JavaScript
+
+Projects:
+- Designed automation scripts
+
+Experience:
+Worked on real-world applications using HTML, CSS, JavaScript
+
+Education:
+B.Tech in Computer Science

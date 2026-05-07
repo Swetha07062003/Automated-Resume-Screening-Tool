@@ -1,0 +1,16 @@
+Name: Rahul
+
+Summary:
+Enthusiastic software engineer with 0 years of experience.
+
+Skills:
+Python, Pandas, Data Analysis
+
+Projects:
+- Designed automation scripts
+
+Experience:
+Worked on real-world applications using Python, Pandas, Data Analysis
+
+Education:
+B.Tech in Computer Science

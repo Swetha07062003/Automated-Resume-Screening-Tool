@@ -1,0 +1,16 @@
+Name: Priya
+
+Summary:
+Enthusiastic software engineer with 0 years of experience.
+
+Skills:
+Python, SQL, Machine Learning
+
+Projects:
+- Built a machine learning model for prediction
+
+Experience:
+Worked on real-world applications using Python, SQL, Machine Learning
+
+Education:
+B.Tech in Computer Science

@@ -1,0 +1,16 @@
+Name: Sneha
+
+Summary:
+Enthusiastic software engineer with 1 years of experience.
+
+Skills:
+Java, Spring Boot, MySQL
+
+Projects:
+- Developed a web application using modern frameworks
+
+Experience:
+Worked on real-world applications using Java, Spring Boot, MySQL
+
+Education:
+B.Tech in Computer Science

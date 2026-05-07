@@ -1,0 +1,16 @@
+Name: Anjali
+
+Summary:
+Enthusiastic software engineer with 2 years of experience.
+
+Skills:
+Python, Pandas, Data Analysis
+
+Projects:
+- Implemented REST APIs
+
+Experience:
+Worked on real-world applications using Python, Pandas, Data Analysis
+
+Education:
+B.Tech in Computer Science
