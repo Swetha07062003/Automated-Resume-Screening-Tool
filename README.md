@@ -73,6 +73,15 @@ Automated-Resume-Screening-Tool/
 
 ![CSV](outputs/csv.png)
 
+
+
+## 🎥 Project Demo
+
+Click below to watch the demo video of the Automated Resume Screening System:
+
+[▶ Watch Demo Video](https://github.com/Swetha07062003/Automated-Resume-Screening-Tool/blob/main/outputs/Resume_Screening_
+System.mp4)
+
 ---
 
 # ⚙️ Installation
