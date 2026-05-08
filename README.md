@@ -79,8 +79,8 @@ Automated-Resume-Screening-Tool/
 
 Click below to watch the demo video of the Automated Resume Screening System:
 
-[▶ Watch Demo Video](https://github.com/Swetha07062003/Automated-Resume-Screening-Tool/blob/main/outputs/Resume_Screening_
-System.mp4)
+[▶ Watch Demo Video](https://github.com/Swetha07062003/Automated-Resume-Screening-Tool/blob/main/outputs/Resume_Screening
+_System.mp4)
 
 ---
 
